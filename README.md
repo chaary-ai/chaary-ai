@@ -1,8 +1,8 @@
 # Charlotte Venditti Hebling
 
-Desenvolvo sistemas e automações com IA pra quem vive de agenda: confirmação, lembrete, pagamento e atendimento funcionando sozinhos.
+Desenvolvo sistemas e automações com apoio de IA para profissionais que trabalham com agendamento: quiz com resultado personalizado, agenda, pagamento integrado, confirmação e lembretes automáticos por e-mail.
 
-Estudante de Análise e Desenvolvimento de Sistemas na Impacta (2027–2028). Aberta a estágio em automação e desenvolvimento. Atendo clientes pela [Charkali](https://charkali.pages.dev).
+Fundadora da [Charkali](https://charkali.pages.dev), empresa de desenvolvimento de sistemas e automação, com app aprovado pela Meta para a API oficial do WhatsApp. Estudante de Análise e Desenvolvimento de Sistemas na Impacta, em busca de estágio na área.
 
 ## Projeto em destaque
 
