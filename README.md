@@ -1,27 +1,32 @@
 # Charlotte Venditti Hebling
 
-Desenvolvo sistemas e automações com apoio de IA para profissionais que trabalham com agendamento: quiz com resultado personalizado, agenda, pagamento integrado, confirmação e lembretes automáticos por e-mail.
+Desenvolvo automações de processos, integrações de sistemas e agentes de IA, da definição do problema à publicação, com IA como ferramenta de desenvolvimento.
 
-Fundadora da [Charkali](https://charkali.pages.dev), empresa de desenvolvimento de sistemas e automação, com app aprovado pela Meta para a API oficial do WhatsApp. Estudante de Análise e Desenvolvimento de Sistemas na Impacta, em busca de estágio na área.
+Fundadora da [Charkali](https://charkali.pages.dev), empresa verificada pela Meta e Provedora de Tecnologia (Tech Provider) do WhatsApp, com aplicativo aprovado para a API oficial. Estudante de Análise e Desenvolvimento de Sistemas na Impacta, em busca de estágio na área.
 
-## Projeto em destaque
+## Projetos
 
 **[DVÄRA · funil de agendamento e pagamento](https://github.com/chaary-ai/DVARA)**, no ar em [dvara.com.br](https://dvara.com.br)
 
-- Página de vendas, questionário com nove resultados e leitura personalizada, agenda e pagamento ligados um ao outro.
-- Automação em Google Apps Script: planilha, e-mails, aviso de pagamento com conferência de token, lembretes, liberação de horário reservado e não pago, relatório diário do funil.
-- Teste automático que percorre as 14.000 combinações de respostas do questionário.
-- LGPD desde o começo: consentimento, descadastro e só os dados que o sistema usa.
+- Questionário com nove resultados, agenda e pagamento ligados num fluxo só.
+- Automação em Google Apps Script que confere cada aviso de pagamento, ignora os repetidos e libera reservas não pagas.
+- Testes automatizados que cobrem as 14.000 combinações de respostas, a cada atualização no GitHub Actions.
 
-## Como eu trabalho
+**[CFO Abundância · agente financeiro no Telegram](https://github.com/chaary-ai/cfo-abundancia)**, feito em n8n
 
-- Uso IA como ferramenta de construção. Eu defino o problema e as regras, decido cada troca e confiro tudo funcionando antes de dizer que está pronto.
-- Registro cada decisão técnica com o porquê, inclusive o que ainda não funciona.
-- Prefiro o simples que não quebra: página sem framework, automação sem mensalidade, nenhuma chave dentro do código.
+- Calcula quanto dá para gastar por dia sem faltar dinheiro antes da próxima entrada.
+- Contas feitas em código, com regras testadas e resumo automático às 7h30.
 
-## Ferramentas que uso nos projetos
+## Diferenciais
 
-HTML, CSS e JavaScript · Google Apps Script · Python e Playwright (testes) · Git e GitHub · Cloudflare Pages · Calendly e Ticto · WhatsApp Business Platform (Meta)
+- **Soluções de ponta a ponta:** o caminho completo do cliente, da primeira visita ao pós-venda, incluindo pagamento pendente, remarcação e descadastro.
+- **Visão de negócio:** mais de 6 anos em cobrança, negociação e atendimento ao cliente.
+- **Segurança e LGPD:** webhooks autenticados, coleta mínima e exclusão automática de dados.
+- **Decisões documentadas:** cada projeto registra as alternativas avaliadas e o motivo da escolha.
+
+## Tecnologias dos projetos
+
+n8n · Google Apps Script (JavaScript) · APIs REST · Webhooks · JSON · HTML e CSS · Python e Playwright (testes) · Git, GitHub e GitHub Actions · Google Sheets · Cloudflare Pages · WhatsApp Business Platform (Meta)
 
 ## Contato
 
